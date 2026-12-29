@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "id": "people-appearance",
+  "title": "Guess Who: People and appearance",
+  "description": "Sixteen illustrated fictional adults with clear differences in hair, eyes, glasses, hats and facial hair. Practice visible descriptions with yes/no questions.",
+  "kind": "guess-who",
+  "version": 1,
+  "candidates": [
+    {
+      "id": "alex",
+      "label": "Alex",
+      "imagePath": "images/alex.png"
+    },
+    {
+      "id": "bella",
+      "label": "Bella",
+      "imagePath": "images/bella.png"
+    },
+    {
+      "id": "chris",
+      "label": "Chris",
+      "imagePath": "images/chris.png"
+    },
+    {
+      "id": "dana",
+      "label": "Dana",
+      "imagePath": "images/dana.png"
+    },
+    {
+      "id": "eli",
+      "label": "Eli",
+      "imagePath": "images/eli.png"
+    },
+    {
+      "id": "faye",
+      "label": "Faye",
+      "imagePath": "images/faye.png"
+    },
+    {
+      "id": "gus",
+      "label": "Gus",
+      "imagePath": "images/gus.png"
+    },
+    {
+      "id": "hana",
+      "label": "Hana",
+      "imagePath": "images/hana.png"
+    },
+    {
+      "id": "ivan",
+      "label": "Ivan",
+      "imagePath": "images/ivan.png"
+    },
+    {
+      "id": "june",
+      "label": "June",
+      "imagePath": "images/june.png"
+    },
+    {
+      "id": "kai",
+      "label": "Kai",
+      "imagePath": "images/kai.png"
+    },
+    {
+      "id": "lina",
+      "label": "Lina",
+      "imagePath": "images/lina.png"
+    },
+    {
+      "id": "max",
+      "label": "Max",
+      "imagePath": "images/max.png"
+    },
+    {
+      "id": "nora",
+      "label": "Nora",
+      "imagePath": "images/nora.png"
+    },
+    {
+      "id": "omar",
+      "label": "Omar",
+      "imagePath": "images/omar.png"
+    },
+    {
+      "id": "pia",
+      "label": "Pia",
+      "imagePath": "images/pia.png"
+    }
+  ],
+  "questions": [
+    {
+      "id": "glasses",
+      "text": "Does this person wear glasses?",
+      "enabled": true
+    },
+    {
+      "id": "hat",
+      "text": "Does this person wear a hat or cap?",
+      "enabled": true
+    },
+    {
+      "id": "beard",
+      "text": "Does this person have a beard on their chin?",
+      "enabled": true
+    },
+    {
+      "id": "mustache",
+      "text": "Does this person have a mustache?",
+      "enabled": true
+    },
+    {
+      "id": "bald",
+      "text": "Is this person bald?",
+      "enabled": true
+    },
+    {
+      "id": "long-hair",
+      "text": "Does this person's hair reach their shoulders or lower?",
+      "enabled": true
+    },
+    {
+      "id": "black-gray-hair",
+      "text": "Is this person's hair black or dark charcoal-gray?",
+      "enabled": true
+    },
+    {
+      "id": "brown-hair",
+      "text": "Is this person's hair brown?",
+      "enabled": true
+    },
+    {
+      "id": "red-hair",
+      "text": "Is this person's hair red or orange?",
+      "enabled": true
+    },
+    {
+      "id": "blonde-hair",
+      "text": "Is this person's hair blonde?",
+      "enabled": true
+    },
+    {
+      "id": "silver-hair",
+      "text": "Is this person's hair light silver-gray?",
+      "enabled": true
+    },
+    {
+      "id": "curly-wavy-hair",
+      "text": "Does this person's visible hair have prominent curls or waves?",
+      "enabled": true
+    },
+    {
+      "id": "curly-ends",
+      "text": "Does this person's hair have clearly curled ends or ringlets?",
+      "enabled": true
+    },
+    {
+      "id": "straight-hair",
+      "text": "Is this person's visible hair mostly straight?",
+      "enabled": true
+    },
+    {
+      "id": "blue-eyes",
+      "text": "Does this person have blue eyes?",
+      "enabled": true
+    },
+    {
+      "id": "green-eyes",
+      "text": "Does this person have green eyes?",
+      "enabled": true
+    },
+    {
+      "id": "brown-eyes",
+      "text": "Does this person have brown eyes?",
+      "enabled": true
+    }
+  ],
+  "answers": {
+    "glasses": {
+      "alex": true,
+      "bella": false,
+      "chris": false,
+      "dana": true,
+      "eli": false,
+      "faye": false,
+      "gus": false,
+      "hana": true,
+      "ivan": true,
+      "june": false,
+      "kai": false,
+      "lina": true,
+      "max": false,
+      "nora": true,
+      "omar": true,
+      "pia": false
+    },
+    "hat": {
+      "alex": false,
+      "bella": false,
+      "chris": false,
+      "dana": false,
+      "eli": true,
+      "faye": false,
+      "gus": false,
+      "hana": false,
+      "ivan": false,
+      "june": true,
+      "kai": false,
+      "lina": false,
+      "max": false,
+      "nora": false,
+      "omar": true,
+      "pia": false
+    },
+    "beard": {
+      "alex": true,
+      "bella": false,
+      "chris": false,
+      "dana": false,
+      "eli": false,
+      "faye": false,
+      "gus": true,
+      "hana": false,
+      "ivan": true,
+      "june": false,
+      "kai": false,
+      "lina": false,
+      "max": false,
+      "nora": false,
+      "omar": false,
+      "pia": false
+    },
+    "mustache": {
+      "alex": true,
+      "bella": false,
+      "chris": true,
+      "dana": false,
+      "eli": false,
+      "faye": false,
+      "gus": true,
+      "hana": false,
+      "ivan": true,
+      "june": false,
+      "kai": false,
+      "lina": false,
+      "max": true,
+      "nora": false,
+      "omar": false,
+      "pia": false
+    },
+    "bald": {
+      "alex": false,
+      "bella": false,
+      "chris": true,
+      "dana": false,
+      "eli": false,
+      "faye": false,
+      "gus": false,
+      "hana": false,
+      "ivan": false,
+      "june": false,
+      "kai": false,
+      "lina": false,
+      "max": false,
+      "nora": false,
+      "omar": false,
+      "pia": false
+    },
+    "long-hair": {
+      "alex": false,
+      "bella": true,
+      "chris": false,
+      "dana": true,
+      "eli": false,
+      "faye": false,
+      "gus": false,
+      "hana": true,
+      "ivan": false,
+      "june": true,
+      "kai": false,
+      "lina": false,
+      "max": false,
+      "nora": true,
+      "omar": false,
+      "pia": true
+    },
+    "black-gray-hair": {
+      "alex": true,
+      "bella": false,
+      "chris": false,
+      "dana": false,
+      "eli": false,
+      "faye": true,
+      "gus": false,
+      "hana": false,
+      "ivan": false,
+      "june": false,
+      "kai": true,
+      "lina": false,
+      "max": false,
+      "nora": false,
+      "omar": true,
+      "pia": true
+    },
+    "brown-hair": {
+      "alex": false,
+      "bella": false,
+      "chris": false,
+      "dana": false,
+      "eli": true,
+      "faye": false,
+      "gus": true,
+      "hana": true,
+      "ivan": false,
+      "june": false,
+      "kai": false,
+      "lina": true,
+      "max": false,
+      "nora": false,
+      "omar": false,
+      "pia": false
+    },
+    "red-hair": {
+      "alex": false,
+      "bella": true,
+      "chris": false,
+      "dana": false,
+      "eli": false,
+      "faye": false,
+      "gus": false,
+      "hana": false,
+      "ivan": true,
+      "june": false,
+      "kai": false,
+      "lina": false,
+      "max": false,
+      "nora": true,
+      "omar": false,
+      "pia": false
+    },
+    "blonde-hair": {
+      "alex": false,
+      "bella": false,
+      "chris": false,
+      "dana": true,
+      "eli": false,
+      "faye": false,
+      "gus": false,
+      "hana": false,
+      "ivan": false,
+      "june": true,
+      "kai": false,
+      "lina": false,
+      "max": false,
+      "nora": false,
+      "omar": false,
+      "pia": false
+    },
+    "silver-hair": {
+      "alex": false,
+      "bella": false,
+      "chris": false,
+      "dana": false,
+      "eli": false,
+      "faye": false,
+      "gus": false,
+      "hana": false,
+      "ivan": false,
+      "june": false,
+      "kai": false,
+      "lina": false,
+      "max": true,
+      "nora": false,
+      "omar": false,
+      "pia": false
+    },
+    "curly-wavy-hair": {
+      "alex": false,
+      "bella": false,
+      "chris": false,
+      "dana": true,
+      "eli": true,
+      "faye": false,
+      "gus": false,
+      "hana": true,
+      "ivan": false,
+      "june": false,
+      "kai": true,
+      "lina": false,
+      "max": false,
+      "nora": true,
+      "omar": false,
+      "pia": true
+    },
+    "curly-ends": {
+      "alex": false,
+      "bella": false,
+      "chris": false,
+      "dana": true,
+      "eli": false,
+      "faye": false,
+      "gus": false,
+      "hana": true,
+      "ivan": false,
+      "june": false,
+      "kai": false,
+      "lina": false,
+      "max": false,
+      "nora": false,
+      "omar": false,
+      "pia": true
+    },
+    "straight-hair": {
+      "alex": true,
+      "bella": true,
+      "chris": false,
+      "dana": false,
+      "eli": false,
+      "faye": true,
+      "gus": false,
+      "hana": false,
+      "ivan": false,
+      "june": true,
+      "kai": false,
+      "lina": false,
+      "max": true,
+      "nora": false,
+      "omar": true,
+      "pia": false
+    },
+    "blue-eyes": {
+      "alex": false,
+      "bella": false,
+      "chris": false,
+      "dana": true,
+      "eli": true,
+      "faye": false,
+      "gus": true,
+      "hana": false,
+      "ivan": false,
+      "june": true,
+      "kai": false,
+      "lina": false,
+      "max": false,
+      "nora": false,
+      "omar": false,
+      "pia": true
+    },
+    "green-eyes": {
+      "alex": false,
+      "bella": true,
+      "chris": false,
+      "dana": false,
+      "eli": false,
+      "faye": false,
+      "gus": false,
+      "hana": false,
+      "ivan": true,
+      "june": false,
+      "kai": false,
+      "lina": true,
+      "max": false,
+      "nora": false,
+      "omar": false,
+      "pia": false
+    },
+    "brown-eyes": {
+      "alex": true,
+      "bella": false,
+      "chris": true,
+      "dana": false,
+      "eli": false,
+      "faye": true,
+      "gus": false,
+      "hana": true,
+      "ivan": false,
+      "june": false,
+      "kai": true,
+      "lina": false,
+      "max": true,
+      "nora": true,
+      "omar": true,
+      "pia": false
+    }
+  }
+}
