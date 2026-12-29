@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "games": [
+    {
+      "id": "people-appearance",
+      "title": "Guess Who: People and appearance",
+      "description": "Sixteen illustrated fictional adults with clear differences in hair, eyes, glasses, hats and facial hair. Practice visible descriptions with yes/no questions.",
+      "kind": "guess-who",
+      "version": 1,
+      "path": "guess-who/people-appearance/preset.json",
+      "counts": {
+        "candidates": 16,
+        "questions": 17
+      }
+    }
+  ]
+}
